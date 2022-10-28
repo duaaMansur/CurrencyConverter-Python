@@ -1,3 +1,4 @@
+import utils.session
 from conversions import *
 
 def main():
